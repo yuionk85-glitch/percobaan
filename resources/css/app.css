@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* File: resources/css/app.css */
+
+@layer utilities {
+    .bg-carsome {
+        background-image: url('../images/background.jpg');
+        background-size: cover;          
+        background-position: center;     
+        background-repeat: no-repeat;    
+        background-attachment: fixed;    
+        min-height: 100vh;
+        width: 100%;
+    }
+    
+    /* Untuk mobile optimization */
+    @media (max-width: 768px) {
+        .bg-carsome {
+            background-attachment: scroll; /* Lebih smooth di mobile */
+        }
+    }
+}
+
+/* Pastikan background selalu menutupi seluruh layar */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
